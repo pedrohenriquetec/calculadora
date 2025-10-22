@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora Matrix - Escolha</title>
+  <link rel="stylesheet" href="calculadora.css" />
+</head>
+<body>
+
+  <div class="calculator">
+
+    <!-- TELA INICIAL DE ESCOLHA -->
+    <div id="choiceScreen">
+      <h1>Escolha o modo</h1>
+      <button id="btnInputExpression">Digitar expressão</button>
+      <button id="btnButtonCalc">Calculadora por botões</button>
+    </div>
+
+  <!-- INPUT DE EXPRESSÃO -->
+<div id="inputExpression" class="section" style="display:none;">
+  <div class="top-buttons">
+    <button id="backToChoice1" class="btn-action">← Voltar</button>
+    <button id="clearExpression" class="btn-action">Apagar</button>
+  </div>
+  <h1>Digite a expressão</h1>
+  <div class="input-section">
+    <label for="expression">Expressão:</label>
+    <input type="text" id="expression" placeholder="Ex: 2 + 2 * (3 / 4)" />
+  </div>
+  <button id="calculateBtn" class="btn-primary">Calcular</button>
+  <div id="resultExpression" class="result"></div>
+</div>
+
+<!-- CALCULADORA POR BOTÕES -->
+<div id="buttonCalculator" class="section" style="display:none;">
+  <div class="top-buttons">
+    <button id="backToChoice2" class="btn-action">← Voltar</button>
+    <button id="clearButtons" class="btn-action">Apagar</button>
+  </div>
+  <h1>Calculadora</h1>
+  <div id="display">0</div>
+  <div class="buttons">
+    <button class="btn" data-value="7">7</button>
+    <button class="btn" data-value="8">8</button>
+    <button class="btn" data-value="9">9</button>
+    <button class="btn" data-value="/">÷</button>
+
+    <button class="btn" data-value="4">4</button>
+    <button class="btn" data-value="5">5</button>
+    <button class="btn" data-value="6">6</button>
+    <button class="btn" data-value="*">×</button>
+
+    <button class="btn" data-value="1">1</button>
+    <button class="btn" data-value="2">2</button>
+    <button class="btn" data-value="3">3</button>
+    <button class="btn" data-value="-">−</button>
+
+    <button class="btn" data-value="0">0</button>
+    <button class="btn" data-value=".">.</button>
+    <button class="btn clear" id="clearBtn">C</button>
+    <button class="btn" data-value="+">+</button>
+
+    <button class="btn equals" id="equalsBtn" style="grid-column: span 4;">
+      =
+    </button>
+  </div>
+  <div id="resultButtons" class="result"></div>
+</div>
+
+
+  </div>
+
+  <script src="calculadora.js"></script>
+</body>
+</html>
